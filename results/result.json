@@ -1,0 +1,17 @@
+{
+ "name": "ssl_convmae",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.868,
+ "chance": 0.6959,
+ "first10_loss": 0.71318,
+ "last10_loss": 0.23938,
+ "gpu_h": 0.037,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 14:41",
+ "notes": "ConvMAE (Gao et al. 2022): conv stages at 32 / 16 px with masked convolution + transformer stage on 8x8 tokens (visible only, 75 % masked), MAE decoder (dim 128, 2 blocks) on normalised pixels. Workshop: no multi-scale fusion into the decoder; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
